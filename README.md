@@ -4,7 +4,7 @@
 Автор и правообладатель: **AxellTseymet** (Copyright © 2026).
 
 ## Скачать
-- **[Скачать ZIP репозитория](https://github.com/AxellTseymet/SchadgeInspector/releases/tag/v0.2-beta)** — архив текущей ветки `main`.
+- **[Скачать ZIP репозитория, новую версию](https://github.com/AxellTseymet/SchadgeInspector/releases/tag/v1.5)** — архив текущей ветки `main`.
 
 ### Как установить и запустить
 1. Скачай архив релиза со страницы выше.
