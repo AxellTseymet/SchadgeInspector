@@ -25,6 +25,5 @@
 ## Лицензия
 См. [LICENSE.txt](LICENSE.txt) — все права принадлежат **AxellTseymet**.
 
-## Фотографии
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/059fa1c8-3133-416a-b60c-4f7b54636bb4" />
+## Фотография
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cd390199-4f8e-42df-9f4b-70618c4bba1f" />
