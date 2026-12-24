@@ -1,32 +1,32 @@
-# Schadge Inspector Code of Conduct
+# Кодекс этики инспектора Schadge
 
-Like the technical community as a whole, the Schadge Inspector team and community is made up of a mixture of professionals and volunteers from all over the world, working on every aspect of the mission - including mentorship, teaching, and connecting people.
+Как и всё техническое сообщество в целом, команда и сообщество Schadge Inspector состоят из профессионалов и волонтёров со всего мира, работающих над всеми аспектами миссии, включая наставничество, обучение и налаживание связей между людьми.
 
-Diversity is one of our huge strengths, but it can also lead to communication issues and unhappiness. To that end, we have a few ground rules that we ask people to adhere to. This code applies equally to founders, mentors and those seeking help and guidance.
+Разнообразие — одна из наших главных сильных сторон, но оно также может приводить к проблемам в общении и недовольству. Поэтому мы разработали несколько основных правил, которых просим придерживаться. Этот кодекс в равной степени применим к основателям, наставникам и тем, кто ищет помощи и руководства.
 
-This isn’t an exhaustive list of things that you can’t do. Rather, take it in the spirit in which it’s intended - a guide to make it easier to enrich all of us and the technical communities in which we participate.
+Это не исчерпывающий список того, что вы не можете сделать. Скорее, воспринимайте его в том духе, в котором он задуман — как руководство, призванное облегчить обогащение жизни всех нас и технических сообществ, в которых мы участвуем.
 
-This code of conduct applies to all spaces managed by the Schadge Inspector project or AxellTseymet. This includes IRC, the mailing lists, the issue tracker, DSF events, and any other forums created by the project team which the community uses for communication. In addition, violations of this code outside these spaces may affect a person's ability to participate within them.
+Настоящий кодекс поведения распространяется на все пространства, управляемые проектом Schadge Inspector или AxellTseymet. Это включает в себя репозитории, списки рассылки, систему отслеживания проблем, чаты и любые другие форумы, созданные командой проекта и используемые сообществом для общения. Кроме того, нарушения этого кодекса за пределами этих пространств могут повлиять на возможность участия человека в них.
 
-If you believe someone is violating the code of conduct, we ask that you report it by emailing [axelltseymet@gmail.com](mailto:axelltseymet@gmail.com). For more details please see our AxellTseymet
+Если вы считаете, что кто-то нарушает кодекс поведения, просим вас сообщить об этом по электронной почте на адрес [axelltseymet@gmail.com](mailto:axelltseymet@gmail.com). Более подробную информацию можно найти на нашем сайте [AxellTseymet](https://axelltseymet.github.io/Panzerkampfwagen/).
 
-- **Be friendly and patient.**
-- **Be welcoming.** We strive to be a community that welcomes and supports people of all backgrounds and identities. This includes, but is not limited to members of any race, ethnicity, culture, national origin, colour, immigration status, social and economic class, educational level, sex, sexual orientation, gender identity and expression, age, size, family status, political belief, religion, and mental and physical ability.
-- **Be considerate.** Your work will be used by other people, and you in turn will depend on the work of others. Any decision you take will affect users and colleagues, and you should take those consequences into account when making decisions. Remember that we're a world-wide community, so you might not be communicating in someone else's primary language.
-- **Be respectful.** Not all of us will agree all the time, but disagreement is no excuse for poor behavior and poor manners. We might all experience some frustration now and then, but we cannot allow that frustration to turn into a personal attack. It’s important to remember that a community where people feel uncomfortable or threatened is not a productive one. Members of the Schadge Inspector community should be respectful when dealing with other members as well as with people outside the Schadge Inspector community.
-- **Be careful in the words that you choose.** We are a community of professionals, and we conduct ourselves professionally. Be kind to others. Do not insult or put down other participants. Harassment and other exclusionary behavior aren't acceptable. This includes, but is not limited to: 
- - Violent threats or language directed against another person.
- - Discriminatory jokes and language.
- - Posting sexually explicit or violent material.
- - Posting (or threatening to post) other people's personally identifying information ("doxing").
- - Personal insults, especially those using racist or sexist terms.
- - Unwelcome sexual attention.
- - Advocating for, or encouraging, any of the above behavior.
- - Repeated harassment of others. In general, if someone asks you to stop, then stop.
-- **When we disagree, try to understand why.** Disagreements, both social and technical, happen all the time and Schadge Inspector is no exception. It is important that we resolve disagreements and differing views constructively. Remember that we’re different. The strength of Schadge Inspector comes from its varied community, people from a wide range of backgrounds. Different people have different perspectives on issues. Being unable to understand why someone holds a viewpoint doesn’t mean that they’re wrong. Don’t forget that it is human to err and blaming each other doesn’t get us anywhere. Instead, focus on helping to resolve issues and learning from mistakes.
+- **Будьте дружелюбны и терпеливы.**
+- **Будьте гостеприимны.** Мы стремимся быть сообществом, которое приветствует и поддерживает людей всех слоёв общества и идентичностей. Это включает, помимо прочего, членов любой расы, этнической принадлежности, культуры, национального происхождения, цвета кожи, иммиграционного статуса, социального и экономического класса, уровня образования, пола, сексуальной ориентации, гендерной идентичности и самовыражения, возраста, телосложения, семейного положения, политических убеждений, религии, а также умственных и физических способностей.
+- **Будьте внимательны.** Вашим результатом будут пользоваться другие люди, и вы, в свою очередь, будете зависеть от работы других. Любое ваше решение повлияет на пользователей и коллег, и вы должны учитывать эти последствия при принятии решений. Помните, что мы — всемирное сообщество, поэтому вы можете общаться не на родном языке другого человека.
+- **Проявляйте уважение.** Не все из нас всегда будут соглашаться друг с другом, но разногласия не являются оправданием для плохого поведения и невежливости. Все мы время от времени можем испытывать разочарование, но нельзя позволять этому разочарованию перерастать в личные нападки. Важно помнить, что сообщество, где люди чувствуют себя некомфортно или находятся под угрозой, не является продуктивным. Члены сообщества Schadge Inspector должны проявлять уважение как к другим членам сообщества, так и к людям за его пределами.
+- **Будьте внимательны к выбору слов.** Мы — сообщество профессионалов, и мы ведём себя профессионально. Будьте добры к другим. Не оскорбляйте и не унижайте других участников. Домогательства и другое дискриминационное поведение недопустимы. Это включает, помимо прочего:
+  - Жестокие угрозы или высказывания, направленные против другого человека.
+  - Дискриминационные шутки и высказывания.
+  - Размещение материалов сексуального характера или сцен насилия.
+  - Размещение (или угроза размещения) личной информации других людей («доксинг»).
+  - Личные оскорбления, особенно с использованием расистских или сексистских выражений.
+  - Нежелательное сексуальное внимание.
+  - Пропаганда или поощрение любого из вышеперечисленных видов поведения.
+  - Повторные домогательства к другим. В целом, если кто-то просит вас остановиться, то остановитесь.
+- **Когда мы не соглашаемся друг с другом, постарайтесь понять почему.** Разногласия, как социальные, так и технические, случаются постоянно, и Schadge Inspector не является исключением. Важно конструктивно разрешать разногласия и различные точки зрения. Помните, что мы все разные. Сила Schadge Inspector заключается в разнообразии сообщества, состоящего из людей с самым разным опытом. У разных людей разные взгляды на проблемы. Неспособность понять, почему кто-то придерживается той или иной точки зрения, не означает, что он неправ. Не забывайте, что ошибаться свойственно человеку, и взаимные обвинения ни к чему не приведут. Вместо этого сосредоточьтесь на помощи в решении проблем и извлечении уроков из ошибок.
 
-Original text courtesy of the [Speak Up! project](http://web.archive.org/web/20141109123859/http://speakup.io/coc.html).
+Адаптировано на основе материалов проекта Speak Up!
 
-## Questions?
+## Есть вопросы?
 
-If you have questions, please see . If that doesn't answer your questions, feel free to [contact us](mailto:axelltseymet@gmail.com).
+Если у вас возникли вопросы, ознакомьтесь с информацией на сайте [Panzerkampfwagen](https://axelltseymet.github.io/Panzerkampfwagen/). Если это не ответит на ваши вопросы, свяжитесь с нами по адресу [axelltseymet@gmail.com](mailto:axelltseymet@gmail.com).
