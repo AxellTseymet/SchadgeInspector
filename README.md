@@ -1,4 +1,4 @@
-# SchadgeInspector (v1.5)
+# SchadgeInspector (v1.6)
 
 Бесплатный локальный сканер файлов и карантин для Windows без подписки.  
 Автор и правообладатель: **AxellTseymet** (Copyright © 2026).
