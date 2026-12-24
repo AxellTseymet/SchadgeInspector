@@ -1,13 +1,14 @@
 #include <windows.h>
 
-101 ICON "stalker.ico"
+101 ICON "Stalker.ico"
 201 RCDATA "warface.ttf"
+1 24 "app.manifest"
 
 VS_VERSION_INFO VERSIONINFO
-FILEVERSION 1,5,0,2
-PRODUCTVERSION 1,5,0,2
+FILEVERSION 1,6,0,1
+PRODUCTVERSION 1,6,0,1
 FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
-FILEFLAGS VS_FF_PRERELEASE
+FILEFLAGS 0
 FILEOS VOS_NT_WINDOWS32
 FILETYPE VFT_APP
 FILESUBTYPE VFT2_UNKNOWN
@@ -18,12 +19,12 @@ BEGIN
         BEGIN
             VALUE "CompanyName", "AxellTseymet"
             VALUE "FileDescription", "SchadgeInspector"
-            VALUE "FileVersion", "1.5"
+            VALUE "FileVersion", "1.6.0.1"
             VALUE "InternalName", "SchadgeInspector"
             VALUE "LegalCopyright", "Copyright (c) 2026 AxellTseymet"
             VALUE "OriginalFilename", "SchadgeInspector.exe"
             VALUE "ProductName", "SchadgeInspector"
-            VALUE "ProductVersion", "1.5"
+            VALUE "ProductVersion", "1.6.0.1"
         END
     END
     BLOCK "VarFileInfo"
